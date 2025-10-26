@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Video Player</string>
+    <string name="title_my_videos">I MIEI VIDEO</string>
+    <string name="no_videos_found">😔\n\nNessun video trovato\n\nAssicurati di aver dato i permessi per accedere ai file</string>
+    <string name="permission_denied">Permesso negato. Non posso accedere ai video.</string>
+    <string name="no_player_found">Nessun player video trovato</string>
+    <string name="error_loading_videos">Errore nel caricamento dei video</string>
+</resources>
